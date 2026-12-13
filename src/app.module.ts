@@ -6,6 +6,12 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { UsersModule } from './users/user.module.js';
 import { AuthModule } from './auth/auth.module.js';
 import { FacilitiesModule } from './facilities/facilities.module.js';
+import { FloorsModule } from './floors/floors.module.js';
+import { ZonesModule } from './zones/zones.module.js';
+import { ParkingSlotsModule } from './parking-slots/parking-slots.module.js';
+import { OperatorFacilitiesModule } from './operator-facilities/operator-facilities.module.js';
+import { CustomersModule } from './customers/customers.module.js';
+import { VehiclesModule } from './vehicles/vehicles.module.js';
 
 @Module({
   imports: [
@@ -38,6 +44,18 @@ import { FacilitiesModule } from './facilities/facilities.module.js';
     AuthModule,
 
     FacilitiesModule,
+
+    FloorsModule,
+
+    ZonesModule,
+
+    ParkingSlotsModule,
+
+    OperatorFacilitiesModule,
+
+    CustomersModule,
+
+    VehiclesModule,
   ],
 })
 export class AppModule {}
