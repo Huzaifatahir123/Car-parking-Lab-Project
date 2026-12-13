@@ -12,6 +12,9 @@ import { ParkingSlotsModule } from './parking-slots/parking-slots.module.js';
 import { OperatorFacilitiesModule } from './operator-facilities/operator-facilities.module.js';
 import { CustomersModule } from './customers/customers.module.js';
 import { VehiclesModule } from './vehicles/vehicles.module.js';
+import { ReservationsModule } from './reservations/reservations.module.js';
+import { ParkingSessionsModule } from './parking-sessions/parking-sessions.module.js';
+import { PricingModule } from './pricing/pricing.module.js';
 
 @Module({
   imports: [
@@ -56,6 +59,12 @@ import { VehiclesModule } from './vehicles/vehicles.module.js';
     CustomersModule,
 
     VehiclesModule,
+
+    ReservationsModule,
+
+    ParkingSessionsModule,
+
+    PricingModule,
   ],
 })
 export class AppModule {}
